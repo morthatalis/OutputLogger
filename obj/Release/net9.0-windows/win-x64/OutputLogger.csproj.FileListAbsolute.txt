@@ -1,0 +1,14 @@
+C:\Users\hallo\source\repos\OutputLogger\bin\Release\net9.0-windows\win-x64\OutputLogger.exe
+C:\Users\hallo\source\repos\OutputLogger\bin\Release\net9.0-windows\win-x64\OutputLogger.deps.json
+C:\Users\hallo\source\repos\OutputLogger\bin\Release\net9.0-windows\win-x64\OutputLogger.runtimeconfig.json
+C:\Users\hallo\source\repos\OutputLogger\bin\Release\net9.0-windows\win-x64\OutputLogger.dll
+C:\Users\hallo\source\repos\OutputLogger\obj\Release\net9.0-windows\win-x64\OutputLogger.Form1.resources
+C:\Users\hallo\source\repos\OutputLogger\obj\Release\net9.0-windows\win-x64\OutputLogger.csproj.GenerateResource.cache
+C:\Users\hallo\source\repos\OutputLogger\obj\Release\net9.0-windows\win-x64\OutputLogger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hallo\source\repos\OutputLogger\obj\Release\net9.0-windows\win-x64\OutputLogger.AssemblyInfoInputs.cache
+C:\Users\hallo\source\repos\OutputLogger\obj\Release\net9.0-windows\win-x64\OutputLogger.AssemblyInfo.cs
+C:\Users\hallo\source\repos\OutputLogger\obj\Release\net9.0-windows\win-x64\OutputLogger.csproj.CoreCompileInputs.cache
+C:\Users\hallo\source\repos\OutputLogger\obj\Release\net9.0-windows\win-x64\OutputLogger.dll
+C:\Users\hallo\source\repos\OutputLogger\obj\Release\net9.0-windows\win-x64\refint\OutputLogger.dll
+C:\Users\hallo\source\repos\OutputLogger\obj\Release\net9.0-windows\win-x64\OutputLogger.genruntimeconfig.cache
+C:\Users\hallo\source\repos\OutputLogger\obj\Release\net9.0-windows\win-x64\ref\OutputLogger.dll

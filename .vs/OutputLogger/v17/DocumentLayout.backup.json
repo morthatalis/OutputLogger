@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hallo\\source\\repos\\OutputLogger\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FB3208-B8A7-4C0D-99C8-8976CE42BAC8}|OutputLogger.csproj|c:\\users\\hallo\\source\\repos\\outputlogger\\outputlogger.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C1FB3208-B8A7-4C0D-99C8-8976CE42BAC8}|OutputLogger.csproj|solutionrelative:outputlogger.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FB3208-B8A7-4C0D-99C8-8976CE42BAC8}|OutputLogger.csproj|c:\\users\\hallo\\source\\repos\\outputlogger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FB3208-B8A7-4C0D-99C8-8976CE42BAC8}|OutputLogger.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FB3208-B8A7-4C0D-99C8-8976CE42BAC8}|OutputLogger.csproj|c:\\users\\hallo\\source\\repos\\outputlogger\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C1FB3208-B8A7-4C0D-99C8-8976CE42BAC8}|OutputLogger.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hallo\\source\\repos\\OutputLogger\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\hallo\\source\\repos\\OutputLogger\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowDAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T15:50:07.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OutputLogger",
+              "DocumentMoniker": "C:\\Users\\hallo\\source\\repos\\OutputLogger\\OutputLogger.csproj",
+              "RelativeDocumentMoniker": "OutputLogger.csproj",
+              "ToolTip": "C:\\Users\\hallo\\source\\repos\\OutputLogger\\OutputLogger.csproj*",
+              "RelativeToolTip": "OutputLogger.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-03T15:49:19.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hallo\\source\\repos\\OutputLogger\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\hallo\\source\\repos\\OutputLogger\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T15:47:44.203Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
